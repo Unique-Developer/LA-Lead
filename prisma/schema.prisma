@@ -1,0 +1,65 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+/// App-managed CRM row keyed by stable lead key (leadNumber|phone|email)
+model LeadCrm {
+  leadKey   String @id
+  notes     String @default("")
+  followUp1 String @default("")
+  followUp2 String @default("")
+  followUp3 String @default("")
+  appTags   String @default("")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model LeadActivity {
+  id        String   @id @default(cuid())
+  leadKey   String
+  kind      String
+  title     String
+  body      String   @default("")
+  createdAt DateTime @default(now())
+
+  @@index([leadKey])
+}
+
+model LeadDocument {
+  id                     String   @id @default(cuid())
+  leadKey                String
+  storedName             String   @unique
+  originalName           String
+  mime                   String
+  sizeBytes              Int
+  createdAt              DateTime @default(now())
+  /// When set, file bytes live in Cloudinary; storedName is the Cloudinary public_id.
+  cloudinaryResourceType String?
+
+  @@index([leadKey])
+}
+
+model LeadCallLog {
+  id        String   @id @default(cuid())
+  leadKey   String
+  summary   String
+  duration  String   @default("")
+  createdAt DateTime @default(now())
+
+  @@index([leadKey])
+}
+
+model LeadEmailLog {
+  id        String   @id @default(cuid())
+  leadKey   String
+  subject   String
+  body      String   @default("")
+  createdAt DateTime @default(now())
+
+  @@index([leadKey])
+}

@@ -1,0 +1,60 @@
+i want to make my own lead management system / customer management system app. currently i started marketing on instagram. so i get leads from instagram and created to a google sheet where that lead automatically filled. but i want my own app to manage and update things in my iphone. the fileds in my google sheet are
+
+
+A. id
+
+B. created_time
+
+C. ad_id
+
+D. ad_name
+
+E. adset_id
+
+F. adset_name
+
+G. campaign_id
+
+H. campaign_name
+
+I. form_id
+
+J. form_name
+
+K. is_organic
+
+L. platform
+
+M. you_are:
+
+N. what_type_of_project_are_you_working_on?
+
+O. estimated_lighting_budget_for_this_project:
+
+P. what_are_you_looking_for?
+
+Q. when_do_you_need_lighting_solutions_for_this_project?
+
+R. full_name
+
+S. company_name
+
+T. phone_number
+
+U. email
+
+V. city
+
+W. lead_status
+
+Here are columns are created in sheet.
+but i want in my app is
+Lead number, full name, you are, company name, mobile number, email, city, what are you looking for, when do you want lighting solution.
+and i don't want to pay anything. i want to make it free so use that kind of things techstack only.
+
+you have to fetch data from google sheet without interpreting the data.
+create this type of beautiful looking app for my business. theme should me classy and matching to my business..
+little bit about my business. i am lighting business owner provide all type of luxury lighting
+
+Build a premium, high-end Lead Management System for my luxury lighting business. 
+The app must be mobile-responsive (optimized for iPhone) and use a classy elegent theme eye catchy attractive.

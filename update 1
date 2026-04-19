@@ -1,0 +1,85 @@
+1. Dashboard (Main Overview)
+
+This is the first page after login.
+
+Must Show:
+Total Leads
+New Leads Today
+Qualified Leads
+Converted Leads
+Lost Leads
+Follow-ups Due Today
+Leads by Source (Website, Facebook, Referral, etc.)
+
+Charts:
+Monthly Growth Chart
+Leads by Month
+Conversion Rate %
+Top Sales Executive
+Source Performance
+
+2. Lead Management Page
+
+Main page to manage all leads.
+
+Features:
+Search Leads
+Sort Leads
+Add Tags
+
+3. Lead Status Pipeline
+
+Track lead stages.
+
+Example Stages:
+New
+Contacted
+Not Qualified
+Qualified
+Interested
+Proposal Sent
+Negotiation
+Deal Done
+Lost
+
+👉 Best UI: Kanban Board (Drag & Drop)
+
+4. Lead Details Page
+
+When clicking one lead.
+
+Show:
+Full Profile
+Contact Info
+Activity Timeline
+Notes
+Follow-ups 1,2,3 chat box to write what talks done in each follow up
+Emails Sent
+Call Logs
+Documents
+Deals History
+
+
+5. Follow-up Management
+
+Very important for sales.
+
+Features:
+Schedule Call
+Schedule Meeting
+Reminder Notifications
+Task Status
+Daily To-do List
+Auto Alerts
+
+7. Reports & Analytics
+Reports:
+Lead Conversion Report
+User Performance
+Source Report
+Revenue Report
+Daily/Weekly/Monthly Reports
+
+8. Notifications System
+Alerts:
+New Lead
